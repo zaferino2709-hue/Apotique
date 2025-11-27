@@ -1,0 +1,250 @@
+/*Margin untuk mengatur jarak antara elemen*/ 
+/*Padding untuk mengatur jarak antara konten dan batas*/
+/*Box-sizing untuk mengatur bagaimana lebar dan tinggi elemen dihitung*/
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+/*Scroll-behavior untuk mengatur perilaku scroll*/
+
+html{
+  scroll-behavior: smooth;
+
+  /*background-color untuk mengatur warna latar*/
+  /* font-family untuk mengatur jenis huruf*/
+  /*font-size untuk mengatur ukuran huruf*/
+  /* font-weight untuk mengatur ketebalan huruf*/
+  /* text-align untuk mengatur perataan teks*/
+  /* color untuk mengatur warna teks*/
+}
+
+
+.halaman-admin{
+  align-items: center;
+  width: 100%;
+  height: 650px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.halaman-admin label{
+  display: inline-block;
+  width: 150px;
+  text-align: right;
+  margin-right: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1)
+}
+
+.halaman-admin input{
+  width: 250px;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 2px solid #4169e1;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.halaman-admin button{
+  padding: 10px 20px;
+  margin: 10px 5px;
+  background-color: royalblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.halaman-admin button:hover{
+  background-color: darkblue;
+}
+
+.halaman-admin h2{
+  text-align: center;
+  color: royalblue;
+  margin-bottom: 20px;
+}
+
+.halamanlogo{
+  font-family: "Bahnschrift Semibold";
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  gap: 10px;
+}
+
+.halamanlogo img{
+  width: 70px;
+  height: 80px;
+}
+
+.layout-header{
+
+  padding: 15px;
+
+}
+
+.layout-header .halamanlogo h5{
+  color: white;
+}
+
+nav ul{
+  display: flex;
+  list-style: none;
+  font-family: "Bahnschrift Semibold";
+  font-size: 18px;
+  gap: 25px;
+
+}
+
+nav ul li a{
+  text-decoration: none;
+  color: white;
+}
+
+nav ul li a:hover{
+  color: black;
+}
+
+.layout-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: royalblue;
+  position: sticky;
+  top: 0;
+  width: 100%;
+}
+
+.halamannol{
+  width: 100%;
+  height: 500px;
+  font-size: 30px;
+  padding: 150px 20px;
+
+  
+}
+
+.halamannol p{
+  text-align: center;
+ font-family: Times New Roman;
+}
+
+.halamannol img{
+  width: 250px;
+  height: 250px;
+
+}
+.halamansatu p{
+  font-size: 40px;
+  font-family: Times New Roman;
+ font-weight: bold;
+}
+  
+
+.halamansatu{
+  width: 100%;
+  height: 700px;
+    background-image: url("bg1.png");
+  background-size: center;
+  background-position: center;
+  padding: 150px 50px;
+  align-items: center;
+}
+
+.halamansatu .halamanobat{
+  display: flex;
+  gap: 30px;
+}
+
+.halamandua {
+  width: 100%;
+  height: 600PX;
+    background-image: url("bg1.png");
+  background-size: center;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  
+
+}
+
+.halamandua .halaman-admin{
+  justify-content: center;
+  align-items: center;
+  padding: 200px 450px;
+}
+
+.halamansatu .page2{
+  width: 300px;
+  height: 400px;
+  background-color: white;
+  padding: 30px 10px;
+  box-sizing: border-box;
+  border-radius: 20px  ;
+
+}
+
+.halamansatu .page2 p{
+  text-align: center;
+}
+
+
+
+
+
+.halamansatu .page2 img{
+  width: 250px;
+  height: 250px;
+}
+
+
+
+.halamantiga{
+  width: 100%;
+  height: 200px;
+  background-color:royalblue;
+
+  color: white;
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  padding: 100px 450px;
+  text-align: center;
+  
+}
+
+.halamantiga .page1{
+  width: 50%;
+  height: 400px;
+  background-color: black;
+}
+
+
+.halamantiga .page2{
+  width: 50%;
+  height: 400px;
+  background-color: white;
+}
+
+.halamantiga h2{
+  color: #f39c12;
+  margin: 20px 0;
+  font-size: 28px;
+  flex-wrap: wrap  
+}
+
+.halamantiga h3{
+  color: black;
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.halamantiga p{
+  color: white;
+  margin: 5px 0;
+  font-size: 16px;
+}
+

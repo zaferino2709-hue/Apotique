@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Apotique</title>
+  <link rel="Stylesheet" type="text/css" href="style.css">
+  <script type="text/javascript" src="script.js"></script>
+</head>
+
+<body>
+
+  <header class="layout-header">
+    <div class="halamanlogo">
+      <img src="Apotique.png" alt="Apotique Logo">
+      <h5>Apotique<br>For your everyday health</h5>
+    </div>
+
+    <nav>
+        <ul>
+          <li><a href="#tentangkami">Tentang Kami</a></li>
+          <li><a href="#produk">Produk</a></li>
+          <li><a href="#checkout">Checkout</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      
+    </nav>
+  </header>
+
+  <article>
+    <div class="halamannol" id="tentangkami">
+      <p>Apotique adalah website farmasi yang membantu menyalurkan obat-obat yang dibutuhkan oleh masyarakat kepada masyarakat dengan cara yang simpel dan efisien serta harga yang terjangkau</p>
+      <br>
+      <center><img src="Apotique.png" alt="Apotique Logo"></center>
+      <br>
+      <center><h3>Selamat datang di Apotique<h3></center>
+    </div>
+    <div class="halamansatu" id="produk">
+      <div>
+     <center> <p>Obat yang kami jual</p></center>
+      </div>
+      <br>
+      <div class="halamanobat">
+      <div class="page2">
+        <a href="#checkout"><img src="Panadol.png" alt="Product 1"></a>
+    
+        <p>Panadol</p>
+
+      </div>
+      <div class="page2">
+        <a href="#checkout"><img src="Bodrex.png" alt="Product 2"></a>
+        <br>
+        <p>Bodrex</p>
+      </div>
+      <div class="page2">
+        <a href="#checkout"><img src="Woods.png" alt="Product 3"></a>
+        <br>
+        <p>Woods</p>
+      </div>
+      <div class="page2">
+        <a href="#checkout"><img src="Polysilane.png" alt="Product 4"></a>
+        <br>
+        <p>Polysilane</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="halamandua" id="checkout">
+      <div class="halaman-admin" onchange="admin()">
+        <h2>Apotique Checkout</h2>
+
+        <label>Nama Customer :</label>
+        <input type="text" id="nama" placeholder="Masukkan nama anda">
+        <br>
+        <label>Barang :</label>
+        <input type="text" id="barang" placeholder="Masukkan nama barang">
+        <br>
+        <label>Qty :</label>
+        <input type="text" id="qty" placeholder="Masukkan jumlah">
+        <br>
+        <label>Harga :</label>
+        <input type="text" id="harga" placeholder="Masukkan harga">
+        <br>
+        <p>Hasilnya adalah = <span id="hasil">0</span></p>
+
+        <button type="button" onclick="admin()">Proses</button>
+        <button type="button" onclick="cetak()">Cetak</button>
+      </div>
+    </div>
+  </article>
+
+  <footer>
+    <div class="halamantiga"id="about">
+      
+        <h4> © 2025-2026 [Sierra/06, Nathanael/25, Talia/34] [Kelas XI.4]<br><p>SMA Tarakanita Gading Serpong</p></h4>
+        
+        
+
+    </div>
+  </footer>
+
+</body>
+
+</html>
